@@ -1,0 +1,15 @@
+.venv/
+.venv_spark/
+__pycache__/
+*.pyc
+.env
+.env.*
+.user.yml
+profiles.yml
+logs/
+target/
+dbt_packages/
+dbt_project_backup/
+*.duckdb
+*.duckdb.wal
+.ipynb_checkpoints/

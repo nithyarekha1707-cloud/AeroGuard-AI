@@ -1,0 +1,53 @@
+
+version: 2
+
+seeds:
+  - name: raw_engine
+    columns:
+      - name: engine_id
+        data_tests:
+          - not_null
+      - name: cycle
+        data_tests:
+          - not_null
+
+models:
+  - name: stg_engine
+    columns:
+      - name: engine_id
+        data_tests:
+          - not_null
+      - name: cycle
+        data_tests:
+          - not_null
+
+  - name: stg_surveillance
+    columns:
+      - name: event_id
+        data_tests:
+          - unique
+          - not_null
+      - name: aircraft_id
+        data_tests:
+          - not_null
+      - name: anomaly_flag
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [0, 1]
+                quote: false
+
+  - name: mart_fleet_health
+    columns:
+      - name: engine_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: mart_surveillance
+    columns:
+      - name: operational_zone
+        data_tests:
+          - unique
+          - not_null

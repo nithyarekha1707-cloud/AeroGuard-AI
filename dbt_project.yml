@@ -1,0 +1,16 @@
+
+name: 'aeroguard_dbt'
+version: '1.0.0'
+config-version: 2
+
+profile: 'aeroguard_dbt'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+
+models:
+  aeroguard_dbt:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

@@ -1,0 +1,3 @@
+Metric,Lower_Bound,Upper_Bound,Outlier_Count
+speed_kmh,122.5,1230.5,0
+altitude_ft,-6366.25,58221.75,0

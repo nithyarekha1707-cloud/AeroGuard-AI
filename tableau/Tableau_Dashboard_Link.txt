@@ -1,0 +1,1 @@
+Get-Clipboard | Set-Content -Path ".\tableau\Tableau_Dashboard_Link.txt"
